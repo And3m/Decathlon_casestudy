@@ -21,7 +21,8 @@ env/
 Thumbs.db
 
 # Local source data and scratch files
-customer_transactions_sample.xlsx
+data/raw/*
+!data/raw/.gitkeep
 tmp/
 
 # Generated QA evidence not needed by the hosted app

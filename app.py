@@ -352,8 +352,6 @@ def polish(fig: go.Figure, height: int = 410) -> go.Figure:
 
 
 metrics = load_metrics()
-all_monthly = load_table("monthly")
-all_monthly["month"] = pd.to_datetime(all_monthly["month"])
 customers = load_table("customers")
 cohorts = load_table("cohorts")
 pairs = load_table("product_pairs")
