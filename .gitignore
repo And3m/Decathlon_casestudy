@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local source data and scratch files
+customer_transactions_sample.xlsx
+tmp/
+
+# Generated QA evidence not needed by the hosted app
+outputs/ui_qa/
+outputs/ui_qa_final/
+outputs/dashboard_preview.png
+outputs/dashboard_tabs_preview.png
+outputs/dark_methodology_final.png
+
+# Notebook checkpoints
+.ipynb_checkpoints/

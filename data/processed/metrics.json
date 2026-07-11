@@ -1,0 +1,35 @@
+{
+  "data_quality": {
+    "source_rows": 1067371,
+    "rows_after_exact_deduplication": 1055238,
+    "exact_duplicate_rows_removed": 12133,
+    "missing_customer_rows": 242870,
+    "missing_customer_share": 0.23015660921991057,
+    "missing_description_rows": 4382,
+    "cancelled_rows": 19433,
+    "nonpositive_quantity_rows": 22889,
+    "nonpositive_price_rows": 6196,
+    "valid_sales_rows": 1029609,
+    "date_min": "2009-12-01T07:45:00",
+    "date_max": "2011-12-09T12:50:00"
+  },
+  "kpis": {
+    "net_sales_revenue": 20913891.468000002,
+    "orders": 40077,
+    "identified_customers": 5878,
+    "average_order_value": 521.8427394266038,
+    "units": 11385368.0,
+    "identified_revenue_share": 0.8456322279887619,
+    "repeat_customer_rate": 0.7238856753997959,
+    "cancelled_value": 1524161.9500000002,
+    "cancellation_value_rate": 0.06792754797425093,
+    "weighted_month_1_retention": 0.23145299145299145,
+    "median_days_to_second_purchase": 55.0
+  },
+  "concentration": {
+    "top_1pct_revenue_share": 0.32016446667121295,
+    "top_5pct_revenue_share": 0.520710510316763,
+    "top_10pct_revenue_share": 0.6400957242626952,
+    "top_20pct_revenue_share": 0.7732431363205065
+  }
+}

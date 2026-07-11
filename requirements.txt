@@ -1,0 +1,5 @@
+streamlit>=1.45,<2
+pandas>=2.3,<3
+pyarrow>=20,<24
+duckdb>=1.4,<2
+plotly>=6,<7
