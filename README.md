@@ -1,5 +1,9 @@
 # Decathlon Customer Insights Dashboard
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://decathloncasestudy-g84ewfjf6r7c72yi69girq.streamlit.app/)
+
+**Live dashboard:** [decathloncasestudy-g84ewfjf6r7c72yi69girq.streamlit.app](https://decathloncasestudy-g84ewfjf6r7c72yi69girq.streamlit.app/)
+
 An end-to-end customer analytics case study built from more than one million retail transaction rows. The project combines reproducible data preparation, customer segmentation, cohort retention, product and market analysis, an executable notebook, and an interactive Streamlit dashboard.
 
 The central business question is:
@@ -113,20 +117,23 @@ A customer belongs to the calendar month of their first valid purchase. Retentio
 ├── analysis/
 │   └── customer_insights_case_study.ipynb
 ├── data/
+│   ├── raw/                         # local only; ignored by Git
+│   │   └── customer_transactions_sample.xlsx
 │   └── processed/
 │       ├── transactions.parquet
 │       ├── customers.parquet
 │       ├── orders.parquet
 │       └── ...
+├── docs/
+│   ├── case_study_brief.pdf
+│   └── presentation_content.md
 ├── outputs/
 │   ├── charts/
 │   ├── dashboard_preview_light.png
-│   ├── dashboard_preview_dark.png
-│   └── Presentation_Content.md
+│   └── dashboard_preview_dark.png
 ├── src/
 │   ├── build_analysis.py
-│   ├── create_notebook.py
-│   └── create_presentation.mjs
+│   └── create_notebook.py
 ├── app.py
 ├── requirements.txt
 ├── requirements-dev.txt
@@ -169,7 +176,7 @@ Open `http://localhost:8501`.
 
 The hosted dashboard uses the committed files under `data/processed/`. Rebuilding them requires the source workbook, which is intentionally excluded from Git because it is large and may have separate distribution terms.
 
-1. Place `customer_transactions_sample.xlsx` in the repository root.
+1. Place `customer_transactions_sample.xlsx` under `data/raw/`.
 2. Install the full analytical toolchain:
 
 ```bash
@@ -213,7 +220,7 @@ Deployment steps:
 
 Community Cloud executes the application from the repository root, so local testing should also be run from the root. See the official [deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) and [file-organization guidance](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/file-organization).
 
-After deployment, add the live application URL near the top of this README and optionally add a Streamlit badge.
+The live application badge and URL are included at the top of this README.
 
 ## Deployment checklist
 
@@ -226,8 +233,8 @@ After deployment, add the live application URL near the top of this README and o
 - [x] Dashboard screenshots included
 - [x] No application secrets required
 - [x] GitHub repository configured: `And3m/Decathlon_casestudy`
-- [ ] Add the deployed Streamlit URL
-- [ ] Perform a final smoke test on the hosted URL
+- [x] Deployed Streamlit URL added
+- [x] Hosted application smoke-tested
 
 ## Verification
 

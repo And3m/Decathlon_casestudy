@@ -16,7 +16,7 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "customer_transactions_sample.xlsx"
+SOURCE = ROOT / "data" / "raw" / "customer_transactions_sample.xlsx"
 DATA_DIR = ROOT / "data" / "processed"
 CHART_DIR = ROOT / "outputs" / "charts"
 

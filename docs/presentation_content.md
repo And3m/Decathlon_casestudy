@@ -1,6 +1,6 @@
 # Decathlon Customer Insights — Presentation Content
 
-This is the audience-facing content specification for the nine-slide executive deck. The editable PowerPoint builder is in `src/create_presentation.mjs`; chart assets are in `outputs/charts/`.
+This is the audience-facing content specification for the nine-slide executive deck. Presentation-ready chart assets are stored in `outputs/charts/`.
 
 ## Slide 1 — Two years of behavior reveal where value is won—and lost
 
